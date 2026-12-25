@@ -1,16 +1,42 @@
-## Hi there 👋
+# Good morning, I'm NobleHoney11
 
-<!--
-**NobleHoney11/NobleHoney11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Talk is cheap, show me the code. Data analyst.
 
-Here are some ideas to get you started:
+> Howdy — Embedded systems developer • JavaScript • native Bulgarian, fluent Hindi • baking bread ✨ 📷
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### When I'm not coding
+
+- Loves violin and podcasts
+- Usually outside when the weather cooperates
+
+### Tech I use
+
+- Rust
+- Python
+- OCaml
+- Go
+- C++ & Python
+- Python & PyTorch
+- Python & pandas
+
+### About me
+
+- 🌱 Learning Polish and Greek
+- 🔭 Currently building a tiny web service
+- 📍 Based in Lisbon, Portugal
+- 💬 Ask me about APIs
+
+### Curious about
+
+- testing
+- web performance
+- open source
+
+### Languages
+
+- Conversational Japanese
+
+### What I'm up to
+
+- 🧪 Exploring open source
+- 🔨 Building a notes app
